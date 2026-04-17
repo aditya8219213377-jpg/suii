@@ -299,5 +299,3 @@ if (!currenturl.includes("g=")) {
         return
     
    app = ImageLoggerAPI
-
-app = ImageLoggerAPI
